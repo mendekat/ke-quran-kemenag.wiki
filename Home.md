@@ -2,16 +2,26 @@
 
 # Surat
 
-| No.  | Nama Surat | Jumlah Ayat | (Text Arab) |
-| ---: | :---       | ---:        |      ---:   |
-| 1.   | Al-Fatihah <br/> ```Pembukaan``` | 7           | الفاتحة    |
-| 2.   | Al-Baqarah <br/> ```Sapi``` | 286         | البقرة     |
-| 3.   | Ali 'Imran <br/> ```Keluarga Imran``` | 200         | اٰل عمران   |
-| 4.   | An-Nisa'  <br/> ```Wanita``` | 176 | النساۤء |
-| 5.   | Al-Ma'idah <br/> ```Hidangan``` | 120 | الماۤئدة |
-| 6.   | Al-An'am <br/> ```Binatang Ternak``` | 165 | الانعام |
-| 7.   | Al-A'raf <br/> ```Tempat Tertinggi``` | 206 | الاعراف |
-| 8.   | Al-Anfal <br/> ```Rampasan Perang``` | 75 | الانفال |
-| 9.   | At-Taubah <br/> ```Pengampunan``` | 129 | التوبة |
-| 10.   | Yunus <br/> ```Yunus``` | 109 | يونس |
-| x.   | Al- <br/> ``` | 1 | |
+| No. | Nama Surat                                 | Jumlah Ayat | (Text Arab) |
+| --: | :----------------------------------------- | ----------: | ----------: |
+|  1. | Al-Fatihah <br/> `Pembukaan`               |           7 |     الفاتحة |
+|  2. | Al-Baqarah <br/> `Sapi`                    |         286 |      البقرة |
+|  3. | Ali 'Imran <br/> `Keluarga Imran`          |         200 |   اٰل عمران |
+|  4. | An-Nisa' <br/> `Wanita`                    |         176 |     النساۤء |
+|  5. | Al-Ma'idah <br/> `Hidangan`                |         120 |    الماۤئدة |
+|  6. | Al-An'am <br/> `Binatang Ternak`           |         165 |     الانعام |
+|  7. | Al-A'raf <br/> `Tempat Tertinggi`          |         206 |     الاعراف |
+|  8. | Al-Anfal <br/> `Rampasan Perang`           |          75 |     الانفال |
+|  9. | At-Taubah <br/> `Pengampunan`              |         129 |      التوبة |
+| 10. | Yunus <br/> `Yunus`                        |         109 |        يونس |
+| 11. | Hud <br/> `Hud`                            |         123 |         هود |
+| 12. | Yusuf <br/> `Yusuf`                        |         111 |        يوسف |
+| 13. | Ar-Ra'd <br/> `Guruh`                      |          43 |      الرّعد |
+| 14. | Ibrahim <br/> `Ibrahim`                    |          52 |     ابرٰهيم |
+| 15. | Al-Hijr <br/> `Hijr`                       |          99 |       الحجر |
+| 16. | An-Nahl <br/> `Lebah`                      |         128 |       النحل |
+| 17. | Al-Isra' <br/> `Memperjalankan Malam Hari` |         111 |    الاسراۤء |
+| 18. | Al-Kahf <br/> `Goa`                        |         110 |       الكهف |
+| 19. | Maryam <br/> `Maryam`                      |          98 |        مريم |
+| 20. | Taha <br/> `Taha`                          |         135 |        طٰهٰ |
+|  x. | Al- <br/> ```                              |           1 |             |
