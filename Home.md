@@ -24,4 +24,14 @@
 | 18. | Al-Kahf <br/> `Goa`                        |         110 |       الكهف |
 | 19. | Maryam <br/> `Maryam`                      |          98 |        مريم |
 | 20. | Taha <br/> `Taha`                          |         135 |        طٰهٰ |
-|  x. | Al- <br/> ```                              |           1 |             |
+| 21. | Al-Anbiya' <br/> `Para Nabi`               |         112 |   الانبياۤء |
+| 22. | Al-Hajj <br/> `Haji`                       |          78 |        الحج |
+| 23. | Al-Mu'minun <br/> `Orang-Orang Mukmin`     |         118 |    المؤمنون |
+| 24. | An-Nur <br/> `Cahaya`                      |          64 |      النّور |
+| 25. | Al-Furqan <br/> `Pembeda`                  |          77 |     الفرقان |
+| 26. | Asy-Syu'ara' <br/> `Para Penyihir`         |         227 |    الشعراۤء |
+| 27. | An-Naml <br/> `Semut-Semut`                |          93 |       النمل |
+| 28. | Al-Qasas <br/> `Kisah-Kisah`               |          88 |       القصص |
+| 29. | Al-'Ankabut <br/> `Laba-Laba`              |          69 |    العنكبوت |
+| 30. | Ar-Rum <br/> `Romawi`                      |          34 |      الرّوم |
+|  x. | Al- <br/> ``                               |           1 |             |
