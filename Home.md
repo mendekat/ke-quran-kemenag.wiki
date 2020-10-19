@@ -44,4 +44,14 @@
 | 38. | Sad <br/> `Sad`                            |          88 |           ص |
 | 39. | Az-Zumar <br/> `Rombongan`                 |          75 |       الزمر |
 | 40. | Gafir <br/> `Maha Pengampun`               |          85 |        غافر |
+| 41. | Fussilat- <br/> `Yang Dijelaskan`          |          54 |       فصّلت |
+| 42. | Asy-Syura <br/> `Musyawarah`               |          53 |      الشورى |
+| 43. | Az-Zukhruf <br/> `Perhiasan`               |          89 |      الزخرف |
+| 44. | Ad-Dukhan <br/> `Kabut`                    |          59 |      الدخان |
+| 45. | Al-Jasiyah <br/> `Berlutut`                |          37 |     الجاثية |
+| 46. | Al-Ahqaf <br/> `Bukit Pasir`               |          35 |     الاحقاف |
+| 47. | Muhammad <br/> `Muhammad`                  |          38 |       محمّد |
+| 48. | Al-Fath <br/> `Kemenangan`                 |          29 |       الفتح |
+| 49. | Al-Hujurat <br/> `Kamar-Kamar`             |          18 |     الحجرٰت |
+| 50. | Qaf <br/> `Qaf`                            |          45 |           ق |
 |  x. | Al- <br/> ``                               |           1 |             |
