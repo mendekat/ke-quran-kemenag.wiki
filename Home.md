@@ -33,5 +33,15 @@
 | 27. | An-Naml <br/> `Semut-Semut`                |          93 |       النمل |
 | 28. | Al-Qasas <br/> `Kisah-Kisah`               |          88 |       القصص |
 | 29. | Al-'Ankabut <br/> `Laba-Laba`              |          69 |    العنكبوت |
-| 30. | Ar-Rum <br/> `Romawi`                      |          34 |      الرّوم |
+| 30. | Ar-Rum <br/> `Romawi`                      |          60 |      الرّوم |
+| 31. | Luqman <br/> `Luqman`                      |          34 |       لقمٰن |
+| 32. | As-Sajdah <br/> `Sajdah`                   |          30 |     السّجدة |
+| 33. | Al-Ahzab <br/> `Golongan Yang Bersekutu`   |          73 |     الاحزاب |
+| 34. | Saba' <br/> `Saba'`                        |          54 |         سبأ |
+| 35. | Fatir <br/> `Maha Pencipa`                 |          45 |        فاطر |
+| 36. | Yasin <br/> `Yasin`                        |          83 |        يٰسۤ |
+| 37. | As-Saffat <br/> `Barisan-Barisan`          |         182 |  الصّٰۤفّٰت |
+| 38. | Sad <br/> `Sad`                            |          88 |           ص |
+| 39. | Az-Zumar <br/> `Rombongan`                 |          75 |       الزمر |
+| 40. | Gafir <br/> `Maha Pengampun`               |          85 |        غافر |
 |  x. | Al- <br/> ``                               |           1 |             |
