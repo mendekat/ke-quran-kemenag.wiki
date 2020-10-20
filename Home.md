@@ -54,4 +54,14 @@
 | 48. | Al-Fath <br/> `Kemenangan`                 |          29 |       الفتح |
 | 49. | Al-Hujurat <br/> `Kamar-Kamar`             |          18 |     الحجرٰت |
 | 50. | Qaf <br/> `Qaf`                            |          45 |           ق |
+| 51. | Az-Zariyat <br/> `Angin yang Menerbangkan` |          60 |   الذّٰريٰت |
+| 52. | At-Tur <br/> `Bukit Tursina`               |          49 |       الطور |
+| 53. | An-Najm <br/> `Bintang`                    |          62 |       النجم |
+| 54. | Al-Qamar <br/> `Bulan`                     |          54 |       القمر |
+| 55. | Ar-Rahman <br/> `Maha Pengasih`            |          78 |      الرحمن |
+| 56. | Al-Waqi'ah <br/> `Hari Kiamat`             |          96 |     الواقعة |
+| 57. | Al-Hadid <br/> `Besi`                      |          29 |      الحديد |
+| 58. | Al-Mujadalah <br/> `Gugatan`               |          22 |    المجادلة |
+| 59. | Al-Hasyr <br/> `Pengusiran`                |          24 |       الحشر |
+| 60. | Al-Mumtahanah <br/> `Wanita Yang Diuji`    |          13 |    الممتحنة |
 |  x. | Al- <br/> ``                               |           1 |             |
