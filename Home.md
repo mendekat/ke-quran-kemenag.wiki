@@ -44,7 +44,7 @@
 | 38. | Sad <br/> `Sad`                            |          88 |           ص |
 | 39. | Az-Zumar <br/> `Rombongan`                 |          75 |       الزمر |
 | 40. | Gafir <br/> `Maha Pengampun`               |          85 |        غافر |
-| 41. | Fussilat- <br/> `Yang Dijelaskan`          |          54 |       فصّلت |
+| 41. | Fussilat <br/> `Yang Dijelaskan`           |          54 |       فصّلت |
 | 42. | Asy-Syura <br/> `Musyawarah`               |          53 |      الشورى |
 | 43. | Az-Zukhruf <br/> `Perhiasan`               |          89 |      الزخرف |
 | 44. | Ad-Dukhan <br/> `Kabut`                    |          59 |      الدخان |
@@ -64,4 +64,14 @@
 | 58. | Al-Mujadalah <br/> `Gugatan`               |          22 |    المجادلة |
 | 59. | Al-Hasyr <br/> `Pengusiran`                |          24 |       الحشر |
 | 60. | Al-Mumtahanah <br/> `Wanita Yang Diuji`    |          13 |    الممتحنة |
+| 61. | As-Saff <br/> `Barisan`                    |          14 |      الصّفّ |
+| 62. | Al-Jumu'ah <br/> `Jum'at`                  |          11 |      الجمعة |
+| 63. | Al-Munafiqun <br/> `Orang-Orang Munafik`   |          11 |   المنٰفقون |
+| 64. | At-Tagabun <br/> `Pengungkapan Kesalahan`  |          18 |     التغابن |
+| 65. | At-Talaq <br/> `Talak`                     |          12 |      الطلاق |
+| 66. | Al-Tahrim <br/> `Pengharaman`              |          12 |     التحريم |
+| 67. | Al-Mulk <br/> `Kerajaan`                   |          30 |       الملك |
+| 68. | Al-Qalam <br/> `Pena`                      |          52 |       القلم |
+| 69. | Al-Haqqah <br/> `Hari Kiamat`              |          52 |    الحاۤقّة |
+| 70. | Al-Ma'arij <br/> `Tempat Naik`             |          44 |     المعارج |
 |  x. | Al- <br/> ``                               |           1 |             |
