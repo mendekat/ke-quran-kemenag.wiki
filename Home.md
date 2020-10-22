@@ -74,4 +74,14 @@
 | 68. | Al-Qalam <br/> `Pena`                      |          52 |       القلم |
 | 69. | Al-Haqqah <br/> `Hari Kiamat`              |          52 |    الحاۤقّة |
 | 70. | Al-Ma'arij <br/> `Tempat Naik`             |          44 |     المعارج |
+| 71. | Nuh <br/> `Nuh`                            |          28 |         نوح |
+| 72. | Al-Jinn <br/> `Jin`                        |          28 |        الجن |
+| 73. | Al-Muzzammil <br/> `Orang Yang Berselimut` |          20 |    المزّمّل |
+| 74. | Al-Muddassir <br/> `Orang Yang Berkemul`   |          56 |    المدّثّر |
+| 75. | Al-Qiyamah <br/> `Hari Kiamat`             |          40 |     القيٰمة |
+| 76. | Al-Insan <br/> `Manusia`                   |          31 |     الانسان |
+| 77. | Al-Mursalat <br/> `Malaikat Yang Diutus`   |          50 |    المرسلٰت |
+| 78. | An-Naba' <br/> `Berita Besar`              |          40 |       النبأ |
+| 79. | An-Nazi'at <br/> `Malaikat Yang Mencabut`  |          46 |   النّٰزعٰت |
+| 80. | 'Abasa <br/> `Bermuka Masam`               |          42 |         عبس |
 |  x. | Al- <br/> ``                               |           1 |             |
